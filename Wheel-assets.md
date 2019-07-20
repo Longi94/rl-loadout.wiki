@@ -150,7 +150,7 @@
 | Rocket Forge II |  |
 | Rocket Forge II: Holographic |  |
 | Roulette |  |
-| SARPBC-10 |  |
+| SARPBC-10 | wheel_anniversary_SF.upk |
 | SLK |  |
 | Sanchez DC-137 |  |
 | Santa Fe |  |

@@ -7,7 +7,7 @@
 | ARA-51 |  |
 | ARMR |  |
 | Aero Mage |  |
-| Aero Mage Pro |  |
+| Aero Mage Pro | Wheel_airmage_pro_T_SF |
 | Aether |  |
 | Aftershock |  |
 | Alchemist |  |

@@ -6,8 +6,8 @@
 | '99 Nissan Skyline GT-R R34 |  |
 | ARA-51 |  |
 | ARMR |  |
-| Aero Mage |  |
-| Aero Mage Pro | Wheel_airmage_pro_T_SF |
+| Aero Mage | Wheel_airmage_SF  |
+| Aero Mage Pro | Wheel_airmage_pro_SF |
 | Aether |  |
 | Aftershock |  |
 | Alchemist |  |

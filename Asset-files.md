@@ -1,23 +1,239 @@
-The thumbnails are usually in a file with the same name but ends in `_T_SF.upk`.
-
-## Bodies
-
 | Name | File |
 | ---- | ---- |
-| Dominus | Body_MuscleCar_SF.upk |
-| Octane | Body_Octane_SF.upk |
-
-## Skins
-
-| Name | File |
-| ---- | ---- |
-
-## Wheels
-
-| Name | File |
-| ---- | ---- |
-| Chakram | WHEEL_CarCar_SF |
-| Hot Wheels 50th | wheel_50th_SF |
+| '16 Batmobile |  |
+| '70 Dodge Charger R/T |  |
+| '89 Batmobile |  |
+| '99 Nissan Skyline GT-R R34 |  |
+| ARA-51 |  |
+| ARMR |  |
+| Aero Mage |  |
+| Aero Mage Pro |  |
+| Aether |  |
+| Aftershock |  |
+| Alchemist |  |
+| Almas |  |
+| Apex |  |
+| Armadillo |  |
+| Asik |  |
+| Asik: Infinite |  |
+| Asterias |  |
+| Balla-Carr� |  |
+| Bender |  |
+| Bionic |  |
+| Blender |  |
+| Capacitor I |  |
+| Capacitor II |  |
+| Capacitor III |  |
+| Capacitor IV |  |
+| Carriage |  |
+| Cassette |  |
+| Cauldron |  |
+| Celestial I |  |
+| Celestial II |  |
+| Centro |  |
+| Chakram | WHEEL_CarCar_SF.upk |
+| Christmas Wreath |  |
+| Chrono |  |
+| Clockwork |  |
+| Cog |  |
+| Cristiano |  |
+| Cruxe |  |
+| Daemon-Kelpie |  |
+| DeLorean Time Machine |  |
+| Decenium |  |
+| Decennium Pro |  |
+| Demon Disc |  |
+| Dieci |  |
+| Diomedes |  |
+| Discotheque |  |
+| Doughnut |  |
+| Draco |  |
+| Dynamo |  |
+| E.T. |  |
+| Ecto-1 |  |
+| Emerald |  |
+| Equalizer |  |
+| Esper |  |
+| FGSP |  |
+| FSL |  |
+| Falco |  |
+| Fast 4WD |  |
+| Finny |  |
+| Fireplug |  |
+| Foreman |  |
+| Gaiden |  |
+| Galvan |  |
+| Galvan: Holographic |  |
+| Gazella GT |  |
+| Gearlock |  |
+| Generator I |  |
+| Generator II |  |
+| Gernot |  |
+| Ghostbusters |  |
+| Glo-Rabbet |  |
+| Goldstone (Alpha Reward) |  |
+| Grimalkin |  |
+| Gripstride HX |  |
+| Gripstride HX: Inverted |  |
+| Grog |  |
+| Hikari P5 |  |
+| Hiro |  |
+| Holiday Hearth |  |
+| Hot Hot Wheels |  |
+| Hot Wheels 50th | wheel_50th_SF.upk |
+| Hypnotik |  |
+| Ice Charger |  |
+| Illuminata |  |
+| Infinium |  |
+| Invader |  |
+| Jayvyn |  |
+| Jurassic Jeep� Wrangler |  |
+| K2 |  |
+| Kalos |  |
+| Kyrios |  |
+| Libertine |  |
+| Lobo |  |
+| Looper |  |
+| Low-Poly | wheel_8bit_SF.upk |
+| Lowrider |  |
+| Lucci |  |
+| Luigi NSR |  |
+| Lustrum X10 |  |
+| MR11 |  |
+| Madness I |  |
+| Madness II |  |
+| MainStreet |  |
+| Marauder |  |
+| Mario NSR |  |
+| Masamune |  |
+| Masato |  |
+| McLaren 570s |  |
+| Meridian |  |
+| Metalwork |  |
+| Metalwork: Inverted |  |
+| Moko |  |
+| Mothership |  |
+| Mothership Pro |  |
+| Mountaineer |  |
+| Neptune |  |
+| Ninja |  |
+| Nipper |  |
 | OEM | inside a body asset (like octane) |
-| Septem | wheel_7spoke_SF |
-| Low-Poly | wheel_8bit_SF |
+| OH5 |  |
+| Octavian |  |
+| P-SIMM |  |
+| P-SIMM: Inverted |  |
+| Peppermint |  |
+| Photon |  |
+| Plasmatic |  |
+| Polaris |  |
+| Polaris: Remixed |  |
+| Polychrome |  |
+| Proteus |  |
+| Psyonix |  |
+| Pulsus |  |
+| Puma |  |
+| Puma LE |  |
+| Pyramidia |  |
+| Pyrrhos |  |
+| Quimby |  |
+| REEVRB |  |
+| Raijin |  |
+| Rat Rod |  |
+| Razzle |  |
+| Reactor |  |
+| Reaper |  |
+| Revenant |  |
+| Rhino |  |
+| Ripper |  |
+| Rocket Forge I |  |
+| Rocket Forge II |  |
+| Rocket Forge II: Holographic |  |
+| Roulette |  |
+| SARPBC-10 |  |
+| SLK |  |
+| Sanchez DC-137 |  |
+| Santa Fe |  |
+| Saptarishi |  |
+| Scarab |  |
+| Season 3 - Challenger |  |
+| Season 3 - Champion |  |
+| Season 3 - Prospect |  |
+| Season 3 - Star |  |
+| Season 6 - Bronze |  |
+| Season 6 - Champion |  |
+| Season 6 - Diamond |  |
+| Season 6 - Gold |  |
+| Season 6 - Platinum |  |
+| Season 6 - Silver |  |
+| Season 9 - Bronze |  |
+| Season 9 - Champion |  |
+| Season 9 - Diamond |  |
+| Season 9 - Gold |  |
+| Season 9 - Platinum |  |
+| Season 9 - Silver |  |
+| Septem | wheel_7spoke_SF.upk |
+| Servergate |  |
+| Shazam! |  |
+| Sovereign |  |
+| Sovereign A/T |  |
+| Sovereign Pro |  |
+| Spinner |  |
+| Spiralis |  |
+| Sprocket |  |
+| Sprocket: Infinite |  |
+| Spyder |  |
+| Stallion |  |
+| Stella |  |
+| Stella: Inverted |  |
+| Stern |  |
+| Sunburst |  |
+| Sunset 1986 |  |
+| Sweet Tooth |  |
+| Teller |  |
+| Tempest |  |
+| The Dark Knight Rises Tumbler |  |
+| The Flash |  |
+| Thread-X2 |  |
+| Tomahawk |  |
+| Trahere |  |
+| Triplex |  |
+| Triton |  |
+| Troika |  |
+| Troublemaker I |  |
+| Troublemaker II |  |
+| Troublemaker III |  |
+| Troublemaker IV |  |
+| Tungsten |  |
+| Tunica |  |
+| Turbine |  |
+| Ulterior |  |
+| Usurper |  |
+| Usurper: Holographic |  |
+| Vanemail 482 |  |
+| Vanemail 633 |  |
+| Ved-ava I |  |
+| Ved-ava II |  |
+| Veloce |  |
+| Visionary |  |
+| Voltaic |  |
+| Vortex |  |
+| Vulcan |  |
+| WW5SP |  |
+| WWE |  |
+| Watermelon |  |
+| Wonder Woman |  |
+| Wonderment |  |
+| Yamane |  |
+| Yuzo |  |
+| Z-Plate |  |
+| ZT-17 |  |
+| ZT-19 |  |
+| ZT-19 GS |  |
+| Zefram |  |
+| Zefram: Infinite |  |
+| Zeta |  |
+| Zippy |  |
+| Zomba |  |
+| Zowie |  |
+| Zowie: Infinite |  |

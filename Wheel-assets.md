@@ -71,7 +71,7 @@
 | Gernot |  |
 | Ghostbusters |  |
 | Glo-Rabbet |  |
-| Goldstone (Alpha Reward) |  |
+| Goldstone (Alpha Reward) | WHEEL_AlphaRim_SF.upk |
 | Grimalkin |  |
 | Gripstride HX |  |
 | Gripstride HX: Inverted |  |

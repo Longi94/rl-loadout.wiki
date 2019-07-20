@@ -18,7 +18,7 @@
 | Cyclone |  |
 | DeLorean Time Machine |  |
 | Diestro |  |
-| Dominus |  |
+| Dominus | Body_MuscleCar_SF.upk |
 | Dominus GT |  |
 | Ecto-1 |  |
 | Endo |  |
@@ -49,7 +49,7 @@
 | McLaren 570s |  |
 | Merc |  |
 | Nimbus |  |
-| Octane |  |
+| Octane | Body_Octane_SF.upk |
 | Octane ZSR |  |
 | Paladin |  |
 | Proteus |  |

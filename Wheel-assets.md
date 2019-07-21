@@ -91,7 +91,7 @@
 | K2 |  |
 | Kalos |  |
 | Kyrios |  |
-| Libertine |  |
+| Libertine | wheel_chewy_SF.upk |
 | Lobo |  |
 | Looper |  |
 | Low-Poly | wheel_8bit_SF.upk |
@@ -109,8 +109,8 @@
 | Masato |  |
 | McLaren 570s |  |
 | Meridian |  |
-| Metalwork |  |
-| Metalwork: Inverted |  |
+| Metalwork | wheel_chief_SF.upk |
+| Metalwork: Inverted | wheel_chief_se_SF.upk |
 | Moko |  |
 | Mothership |  |
 | Mothership Pro |  |
@@ -180,8 +180,8 @@
 | Sovereign Pro |  |
 | Spinner |  |
 | Spiralis |  |
-| Sprocket |  |
-| Sprocket: Infinite |  |
+| Sprocket | wheel_clockgear_SF.upk |
+| Sprocket: Infinite | wheel_clockgear_se_SF.upk |
 | Spyder |  |
 | Stallion |  |
 | Stella |  |

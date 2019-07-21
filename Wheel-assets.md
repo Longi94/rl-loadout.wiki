@@ -83,7 +83,7 @@
 | Hot Wheels 50th | wheel_50th_SF.upk |
 | Hypnotik |  |
 | Ice Charger |  |
-| Illuminata |  |
+| Illuminata | wheel_budokan_SF.upk |
 | Infinium |  |
 | Invader |  |
 | Jayvyn |  |
@@ -195,7 +195,7 @@
 | The Dark Knight Rises Tumbler | Wheel_berry_front_SF.upk |
 | The Flash | wheel_bolt_SF.upk |
 | Thread-X2 |  |
-| Tomahawk |  |
+| Tomahawk | wheel_Brink_SF.upk |
 | Trahere |  |
 | Triplex |  |
 | Triton |  |
@@ -208,8 +208,8 @@
 | Tunica | WHEEL_Atlantis_SF.upk |
 | Turbine |  |
 | Ulterior |  |
-| Usurper |  |
-| Usurper: Holographic |  |
+| Usurper | Wheel_Bright_SF.upk |
+| Usurper: Holographic | Wheel_Bright_SE_SF.upk |
 | Vanemail 482 |  |
 | Vanemail 633 |  |
 | Ved-ava I |  |

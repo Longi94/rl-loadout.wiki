@@ -134,7 +134,7 @@
 | Pulsus |  |
 | Puma |  |
 | Puma LE |  |
-| Pyramidia |  |
+| Pyramidia | wheel_aqua_SF.upk |
 | Pyrrhos |  |
 | Quimby |  |
 | REEVRB |  |

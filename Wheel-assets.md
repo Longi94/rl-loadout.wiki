@@ -5,7 +5,7 @@
 | '89 Batmobile |  |
 | '99 Nissan Skyline GT-R R34 |  |
 | ARA-51 |  |
-| ARMR |  |
+| ARMR | wheel_armored_SF.upk |
 | Aero Mage | Wheel_airmage_SF.upk |
 | Aero Mage Pro | Wheel_airmage_pro_SF.upk |
 | Aether | wheel_alberto_SF.upk |
@@ -54,7 +54,7 @@
 | Emerald |  |
 | Equalizer |  |
 | Esper |  |
-| FGSP |  |
+| FGSP | Wheel_3circles_SF.upk |
 | FSL |  |
 | Falco |  |
 | Fast 4WD |  |
@@ -205,7 +205,7 @@
 | Troublemaker III |  |
 | Troublemaker IV |  |
 | Tungsten |  |
-| Tunica |  |
+| Tunica | WHEEL_Atlantis_SF.upk |
 | Turbine |  |
 | Ulterior |  |
 | Usurper |  |

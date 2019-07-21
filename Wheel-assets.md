@@ -192,7 +192,7 @@
 | Sweet Tooth |  |
 | Teller |  |
 | Tempest |  |
-| The Dark Knight Rises Tumbler |  |
+| The Dark Knight Rises Tumbler | Wheel_berry_front_SF.upk |
 | The Flash |  |
 | Thread-X2 |  |
 | Tomahawk |  |

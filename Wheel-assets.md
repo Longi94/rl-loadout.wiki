@@ -43,7 +43,7 @@
 | Decenium |  |
 | Decennium Pro |  |
 | Demon Disc |  |
-| Dieci |  |
+| Dieci | WHEEL_Caliber_SF.upk |
 | Diomedes |  |
 | Discotheque |  |
 | Doughnut |  |

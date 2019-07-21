@@ -18,7 +18,7 @@
 | Asik: Infinite |  |
 | Asterias |  |
 | Balla-Carrà | Wheel_ANouvea_SF.upk |
-| Bender |  |
+| Bender | WHEEL_Ballistic_SF.upk |
 | Bionic |  |
 | Blender |  |
 | Capacitor I |  |

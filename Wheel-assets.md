@@ -193,7 +193,7 @@
 | Teller |  |
 | Tempest |  |
 | The Dark Knight Rises Tumbler | Wheel_berry_front_SF.upk |
-| The Flash |  |
+| The Flash | wheel_bolt_SF.upk |
 | Thread-X2 |  |
 | Tomahawk |  |
 | Trahere |  |
@@ -219,7 +219,7 @@
 | Voltaic |  |
 | Vortex |  |
 | Vulcan |  |
-| WW5SP |  |
+| WW5SP | wheel_bone_SF.upk |
 | WWE |  |
 | Watermelon |  |
 | Wonder Woman |  |
@@ -230,8 +230,8 @@
 | ZT-17 |  |
 | ZT-19 |  |
 | ZT-19 GS |  |
-| Zefram |  |
-| Zefram: Infinite |  |
+| Zefram | wheel_bluemoon_SF.upk |
+| Zefram: Infinite | wheel_bluemoon_SF.upk |
 | Zeta |  |
 | Zippy |  |
 | Zomba |  |

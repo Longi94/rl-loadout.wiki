@@ -1,7 +1,7 @@
 | Name | File |
 | ---- | ---- |
 | '16 Batmobile |  |
-| '70 Dodge Charger R/T |  |
+| '70 Dodge Charger R/T | wheel_challah02_SF.upk |
 | '89 Batmobile |  |
 | '99 Nissan Skyline GT-R R34 |  |
 | ARA-51 |  |

@@ -25,8 +25,8 @@
 | Capacitor II | wheel_betray_tier2_SF.upk |
 | Capacitor III | wheel_betray_tier3_SF.upk |
 | Capacitor IV | wheel_betray_tier4_SF.upk |
-| Carriage |  |
-| Cassette |  |
+| Carriage | WHEEL_Carriage_SF.upk |
+| Cassette | wheel_cassette02_SF.upk |
 | Cauldron |  |
 | Celestial I |  |
 | Celestial II |  |
@@ -72,7 +72,7 @@
 | Ghostbusters |  |
 | Glo-Rabbet |  |
 | Goldstone (Alpha Reward) | WHEEL_AlphaRim_SF.upk |
-| Grimalkin |  |
+| Grimalkin | wheel_cateyes_SF.upk |
 | Gripstride HX |  |
 | Gripstride HX: Inverted |  |
 | Grog |  |

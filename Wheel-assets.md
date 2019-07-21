@@ -66,8 +66,8 @@
 | Galvan: Holographic |  |
 | Gazella GT |  |
 | Gearlock |  |
-| Generator I |  |
-| Generator II |  |
+| Generator I | wheel_Capture_SF.upk |
+| Generator II | wheel_capture_Tier2_SF |
 | Gernot |  |
 | Ghostbusters |  |
 | Glo-Rabbet |  |
@@ -198,7 +198,7 @@
 | Tomahawk | wheel_Brink_SF.upk |
 | Trahere |  |
 | Triplex |  |
-| Triton |  |
+| Triton | wheel_cannonboy_SF.upk |
 | Troika |  |
 | Troublemaker I |  |
 | Troublemaker II |  |

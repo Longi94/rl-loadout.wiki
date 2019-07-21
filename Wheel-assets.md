@@ -11,7 +11,7 @@
 | Aether | wheel_alberto_SF.upk |
 | Aftershock |  |
 | Alchemist |  |
-| Almas |  |
+| Almas | WHEEL_Crypt_SF.upk |
 | Apex |  |
 | Armadillo |  |
 | Asik |  |
@@ -19,7 +19,7 @@
 | Asterias |  |
 | Balla-Carrà | Wheel_ANouvea_SF.upk |
 | Bender | WHEEL_Ballistic_SF.upk |
-| Bionic |  |
+| Bionic | wheel_cyborg_SF.upk |
 | Blender | wheel_blender_SF.upk |
 | Capacitor I | wheel_betray_tier1_SF.upk |
 | Capacitor II | wheel_betray_tier2_SF.upk |
@@ -37,7 +37,7 @@
 | Clockwork |  |
 | Cog |  |
 | Cristiano |  |
-| Cruxe |  |
+| Cruxe | wheel_cruxe_SF.upk |
 | Daemon-Kelpie |  |
 | DeLorean Time Machine |  |
 | Decenium |  |
@@ -46,7 +46,7 @@
 | Dieci | WHEEL_Caliber_SF.upk |
 | Diomedes |  |
 | Discotheque |  |
-| Doughnut |  |
+| Doughnut | WHEEL_Donut_SF.upk |
 | Draco |  |
 | Dynamo |  |
 | E.T. |  |
@@ -68,7 +68,7 @@
 | Gearlock |  |
 | Generator I | wheel_Capture_SF.upk |
 | Generator II | wheel_capture_Tier2_SF |
-| Gernot |  |
+| Gernot | wheel_crush_SF.upk |
 | Ghostbusters |  |
 | Glo-Rabbet |  |
 | Goldstone (Alpha Reward) | WHEEL_AlphaRim_SF.upk |
@@ -143,7 +143,7 @@
 | Razzle |  |
 | Reactor |  |
 | Reaper |  |
-| Revenant |  |
+| Revenant | wheel_compression_SF.upk |
 | Rhino |  |
 | Ripper |  |
 | Rocket Forge I |  |

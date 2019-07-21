@@ -20,11 +20,11 @@
 | Balla-Carrà | Wheel_ANouvea_SF.upk |
 | Bender | WHEEL_Ballistic_SF.upk |
 | Bionic |  |
-| Blender |  |
-| Capacitor I |  |
-| Capacitor II |  |
-| Capacitor III |  |
-| Capacitor IV |  |
+| Blender | wheel_blender_SF.upk |
+| Capacitor I | wheel_betray_tier1_SF.upk |
+| Capacitor II | wheel_betray_tier2_SF.upk |
+| Capacitor III | wheel_betray_tier3_SF.upk |
+| Capacitor IV | wheel_betray_tier4_SF.upk |
 | Carriage |  |
 | Cassette |  |
 | Cauldron |  |
@@ -96,7 +96,7 @@
 | Looper |  |
 | Low-Poly | wheel_8bit_SF.upk |
 | Lowrider |  |
-| Lucci |  |
+| Lucci | WHEEL_Bling_SF.upk |
 | Luigi NSR |  |
 | Lustrum X10 |  |
 | MR11 |  |

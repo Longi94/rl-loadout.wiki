@@ -82,7 +82,7 @@
 | Hot Hot Wheels |  |
 | Hot Wheels 50th | wheel_50th_SF.upk |
 | Hypnotik |  |
-| Ice Charger |  |
+| Ice Charger | wheel_charged_SF.upk |
 | Illuminata | wheel_budokan_SF.upk |
 | Infinium |  |
 | Invader |  |

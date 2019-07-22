@@ -56,44 +56,44 @@
 | wheel_diggy_SF.upk | MR11 |
 | wheel_doggy_SF.upk | Gazella GT |
 | WHEEL_Donut_SF.upk | Doughnut | Paint uses ALPHA channel instead of RED |
-| wheel_dragon_SF.upk |  |
-| WHEEL_Dynamo_SF.upk |  |
-| Wheel_Eggplant_SF.upk |  |
-| wheel_emerald_SF.upk |  |
-| wheel_enspier_SF.upk |  |
-| wheel_esports01_SF.upk |  |
-| Wheel_esports01_SkeletalMesh_SF.upk |  |
-| wheel_esports02_pro_SF.upk |  |
-| wheel_esports02_SF.upk |  |
-| wheel_etb_SF.upk |  |
-| wheel_exotic_SF.upk |  |
-| wheel_feline_SF.upk |  |
-| wheel_fireplace_SF.upk |  |
-| wheel_fireplug_SF.upk |  |
-| wheel_focaccia_SF.upk |  |
-| wheel_follin_SF.upk |  |
-| WHEEL_Forge_SF.upk |  |
-| wheel_fork_SF.upk |  |
-| wheel_fridge_se_SF.upk |  |
-| wheel_fridge_SF.upk |  |
-| wheel_fsl_SF.upk |  |
-| wheel_furniss_SF.upk |  |
-| wheel_gaiden_SF.upk |  |
-| wheel_gearlock_SF.upk |  |
-| wheel_Getsi_SF.upk |  |
-| WHEEL_Gilliam_SF.upk |  |
-| wheel_glassy_SF.upk |  |
-| wheel_globe_SF.upk |  |
-| WHEEL_GreyCar_SF.upk |  |
-| wheel_hanzawa_SF.upk |  |
-| wheel_hiro_SF.upk |  |
-| wheel_hologram_SF.upk |  |
-| wheel_hurl_SF.upk |  |
-| WHEEL_Hydra_SF.upk |  |
-| wheel_hypnos_SF.upk |  |
-| wheel_incinerator_se_SF.upk |  |
-| wheel_incinerator_SF.upk |  |
-| Wheel_InfinityMirror_SF.upk |  |
+| wheel_dragon_SF.upk | Draco |
+| WHEEL_Dynamo_SF.upk | Rat Rod |
+| Wheel_Eggplant_SF.upk | '89 Batmobile |
+| wheel_emerald_SF.upk | Emerald |
+| wheel_enspier_SF.upk | Glo-Rabbet |
+| wheel_esports01_SF.upk | Apex |
+| Wheel_esports01_SkeletalMesh_SF.upk | Apex | Esports wheel with logos |
+| wheel_esports02_pro_SF.upk | Emerald Pro |
+| wheel_esports02_SF.upk | Ninja |
+| wheel_etb_SF.upk | E.T. |
+| wheel_exotic_SF.upk | Troika |
+| wheel_feline_SF.upk | ??? |
+| wheel_fireplace_SF.upk | Holiday Hearth | Multiple meshes, animated |
+| wheel_fireplug_SF.upk | Fireplug |
+| wheel_focaccia_SF.upk | SLK |
+| wheel_follin_SF.upk | Diomedes |
+| WHEEL_Forge_SF.upk | Trahere |
+| wheel_fork_SF.upk | Finny |
+| wheel_fridge_se_SF.upk | Stella: Inverted |
+| wheel_fridge_SF.upk | Stella |
+| wheel_fsl_SF.upk | FSL | Animated textures |
+| wheel_furniss_SF.upk | Lustrum X10 |
+| wheel_gaiden_SF.upk | Gaiden |
+| wheel_gearlock_SF.upk | Gearlock |
+| wheel_Getsi_SF.upk | Moko |
+| WHEEL_Gilliam_SF.upk | Vulcan |
+| wheel_glassy_SF.upk | Triplex |
+| wheel_globe_SF.upk | Celestial I, Celestial II |
+| WHEEL_GreyCar_SF.upk | DeLorean Time Machine |
+| wheel_hanzawa_SF.upk | Masato |
+| wheel_hiro_SF.upk | Hiro |
+| wheel_hologram_SF.upk | Troublemaker I, Troublemaker II, Troublemaker III, Troublemaker IV |
+| wheel_hurl_SF.upk | Centro |
+| WHEEL_Hydra_SF.upk | Stern |
+| wheel_hypnos_SF.upk | Hypnotik |
+| wheel_incinerator_se_SF.upk | Rocket Forge II: Holographic | Animated skeleton |
+| wheel_incinerator_SF.upk | Rocket Forge I, Rocket Forge II | Animated skeleton |
+| Wheel_InfinityMirror_SF.upk | Infinium | Ininfinity effect |
 | wheel_inn_SF.upk |  |
 | wheel_jazz_SF.upk |  |
 | wheel_jzwsp19blue_SF.upk |  |

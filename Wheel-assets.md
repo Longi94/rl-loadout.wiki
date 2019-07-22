@@ -99,7 +99,7 @@
 | Lucci | WHEEL_Bling_SF.upk |
 | Luigi NSR |  |
 | Lustrum X10 |  |
-| MR11 |  |
+| MR11 | wheel_diggy_SF.upk |
 | Madness I |  |
 | Madness II |  |
 | MainStreet |  |

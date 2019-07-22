@@ -1,239 +1,231 @@
-| Name | File |
-| ---- | ---- |
-| '16 Batmobile | WHEEL_Darkcar_SF.upk |
-| '70 Dodge Charger R/T | wheel_challah02_SF.upk |
-| '89 Batmobile |  |
-| '99 Nissan Skyline GT-R R34 |  |
-| ARA-51 |  |
-| ARMR | wheel_armored_SF.upk |
-| Aero Mage | Wheel_airmage_SF.upk |
-| Aero Mage Pro | Wheel_airmage_pro_SF.upk |
-| Aether | wheel_alberto_SF.upk |
-| Aftershock |  |
-| Alchemist |  |
-| Almas | WHEEL_Crypt_SF.upk |
-| Apex |  |
-| Armadillo |  |
-| Asik |  |
-| Asik: Infinite |  |
-| Asterias |  |
-| Balla-Carrà | Wheel_ANouvea_SF.upk |
-| Bender | WHEEL_Ballistic_SF.upk |
-| Bionic | wheel_cyborg_SF.upk |
-| Blender | wheel_blender_SF.upk |
-| Capacitor I | wheel_betray_tier1_SF.upk |
-| Capacitor II | wheel_betray_tier2_SF.upk |
-| Capacitor III | wheel_betray_tier3_SF.upk |
-| Capacitor IV | wheel_betray_tier4_SF.upk |
-| Carriage | WHEEL_Carriage_SF.upk |
-| Cassette | wheel_cassette02_SF.upk |
-| Cauldron |  |
-| Celestial I |  |
-| Celestial II |  |
-| Centro |  |
-| Chakram | WHEEL_CarCar_SF.upk |
-| Christmas Wreath |  |
-| Chrono |  |
-| Clockwork |  |
-| Cog |  |
-| Cristiano |  |
-| Cruxe | wheel_cruxe_SF.upk |
-| Daemon-Kelpie |  |
-| DeLorean Time Machine |  |
-| Decenium |  |
-| Decennium Pro |  |
-| Demon Disc |  |
-| Dieci | WHEEL_Caliber_SF.upk |
-| Diomedes |  |
-| Discotheque |  |
-| Doughnut | WHEEL_Donut_SF.upk |
-| Draco |  |
-| Dynamo |  |
-| E.T. |  |
-| Ecto-1 |  |
-| Emerald |  |
-| Equalizer |  |
-| Esper |  |
-| FGSP | Wheel_3circles_SF.upk |
-| FSL |  |
-| Falco |  |
-| Fast 4WD | wheel_daggy_SF.upk |
-| Finny |  |
-| Fireplug |  |
-| Foreman |  |
-| Gaiden |  |
-| Galvan |  |
-| Galvan: Holographic |  |
-| Gazella GT |  |
-| Gearlock |  |
-| Generator I | wheel_Capture_SF.upk |
-| Generator II | wheel_capture_Tier2_SF |
-| Gernot | wheel_crush_SF.upk |
-| Ghostbusters |  |
-| Glo-Rabbet |  |
-| Goldstone (Alpha Reward) | WHEEL_AlphaRim_SF.upk |
-| Grimalkin | wheel_cateyes_SF.upk |
-| Gripstride HX |  |
-| Gripstride HX: Inverted |  |
-| Grog |  |
-| Hikari P5 |  |
-| Hiro |  |
-| Holiday Hearth |  |
-| Hot Hot Wheels |  |
-| Hot Wheels 50th | wheel_50th_SF.upk |
-| Hypnotik |  |
-| Ice Charger | wheel_charged_SF.upk |
-| Illuminata | wheel_budokan_SF.upk |
-| Infinium |  |
-| Invader |  |
-| Jayvyn |  |
-| Jurassic Jeep� Wrangler |  |
-| K2 |  |
-| Kalos |  |
-| Kyrios | wheel_daisuke_SF.upk |
-| Libertine | wheel_chewy_SF.upk |
-| Lobo |  |
-| Looper |  |
-| Low-Poly | wheel_8bit_SF.upk |
-| Lowrider |  |
-| Lucci | WHEEL_Bling_SF.upk |
-| Luigi NSR |  |
-| Lustrum X10 |  |
-| MR11 | wheel_diggy_SF.upk |
-| Madness I |  |
-| Madness II |  |
-| MainStreet |  |
-| Marauder |  |
-| Mario NSR |  |
-| Masamune |  |
-| Masato |  |
-| McLaren 570s |  |
-| Meridian |  |
-| Metalwork | wheel_chief_SF.upk |
-| Metalwork: Inverted | wheel_chief_se_SF.upk |
-| Moko |  |
-| Mothership |  |
-| Mothership Pro |  |
-| Mountaineer |  |
-| Neptune |  |
-| Ninja |  |
-| Nipper |  |
-| OEM | inside a body asset (like octane) |
-| OH5 |  |
-| Octavian |  |
-| P-SIMM |  |
-| P-SIMM: Inverted |  |
-| Peppermint |  |
-| Photon |  |
-| Plasmatic |  |
-| Polaris |  |
-| Polaris: Remixed |  |
-| Polychrome |  |
-| Proteus |  |
-| Psyonix |  |
-| Pulsus |  |
-| Puma |  |
-| Puma LE |  |
-| Pyramidia | wheel_aqua_SF.upk |
-| Pyrrhos |  |
-| Quimby |  |
-| REEVRB |  |
-| Raijin |  |
-| Rat Rod |  |
-| Razzle |  |
-| Reactor |  |
-| Reaper |  |
-| Revenant | wheel_compression_SF.upk |
-| Rhino |  |
-| Ripper |  |
-| Rocket Forge I |  |
-| Rocket Forge II |  |
-| Rocket Forge II: Holographic |  |
-| Roulette |  |
-| SARPBC-10 | wheel_anniversary_SF.upk |
-| SLK |  |
-| Sanchez DC-137 |  |
-| Santa Fe |  |
-| Saptarishi |  |
-| Scarab |  |
-| Season 3 - Challenger |  |
-| Season 3 - Champion |  |
-| Season 3 - Prospect |  |
-| Season 3 - Star |  |
-| Season 6 - Bronze |  |
-| Season 6 - Champion |  |
-| Season 6 - Diamond |  |
-| Season 6 - Gold |  |
-| Season 6 - Platinum |  |
-| Season 6 - Silver |  |
-| Season 9 - Bronze |  |
-| Season 9 - Champion |  |
-| Season 9 - Diamond |  |
-| Season 9 - Gold |  |
-| Season 9 - Platinum |  |
-| Season 9 - Silver |  |
-| Septem | wheel_7spoke_SF.upk |
-| Servergate |  |
-| Shazam! |  |
-| Sovereign |  |
-| Sovereign A/T |  |
-| Sovereign Pro |  |
-| Spinner |  |
-| Spiralis |  |
-| Sprocket | wheel_clockgear_SF.upk |
-| Sprocket: Infinite | wheel_clockgear_se_SF.upk |
-| Spyder |  |
-| Stallion | WHEEL_DeepDish_SF.upk |
-| Stella |  |
-| Stella: Inverted |  |
-| Stern |  |
-| Sunburst |  |
-| Sunset 1986 |  |
-| Sweet Tooth |  |
-| Teller |  |
-| Tempest |  |
-| The Dark Knight Rises Tumbler | Wheel_berry_front_SF.upk |
-| The Flash | wheel_bolt_SF.upk |
-| Thread-X2 |  |
-| Tomahawk | wheel_Brink_SF.upk |
-| Trahere |  |
-| Triplex |  |
-| Triton | wheel_cannonboy_SF.upk |
-| Troika |  |
-| Troublemaker I |  |
-| Troublemaker II |  |
-| Troublemaker III |  |
-| Troublemaker IV |  |
-| Tungsten |  |
-| Tunica | WHEEL_Atlantis_SF.upk |
-| Turbine |  |
-| Ulterior |  |
-| Usurper | Wheel_Bright_SF.upk |
-| Usurper: Holographic | Wheel_Bright_SE_SF.upk |
-| Vanemail 482 |  |
-| Vanemail 633 |  |
-| Ved-ava I |  |
-| Ved-ava II |  |
-| Veloce |  |
-| Visionary |  |
-| Voltaic |  |
-| Vortex |  |
-| Vulcan |  |
-| WW5SP | wheel_bone_SF.upk |
-| WWE |  |
-| Watermelon |  |
-| Wonder Woman |  |
-| Wonderment |  |
-| Yamane |  |
-| Yuzo |  |
-| Z-Plate |  |
-| ZT-17 |  |
-| ZT-19 |  |
-| ZT-19 GS |  |
-| Zefram | wheel_bluemoon_SF.upk |
-| Zefram: Infinite | wheel_bluemoon_SF.upk |
-| Zeta |  |
-| Zippy |  |
-| Zomba |  |
-| Zowie |  |
-| Zowie: Infinite |  |
+| File | Wheel name | Notes |
+| --- | --- | --- |
+| Wheel_3circles_SF.upk | FGSP | Has animated skeleton |
+| wheel_50th_SF.upk | Hot Wheels 50th | Rim texture has alpha channel |
+| wheel_7spoke_SF.upk | Septem | Painted tires |
+| wheel_8bit_SF.upk | Low-Poly |
+| WHEEL_Aftershock_SF.upk |  |
+| wheel_airmage_pro_SF.upk | Aero Mage Pro |
+| Wheel_airmage_SF.upk | Aero Mage | Has a default texture unaffected by the paint |
+| wheel_alberto_SF.upk | Aether |
+| WHEEL_AlphaRim_SF.upk | Goldstone (Alpha Reward) | Missing tire textures |
+| wheel_anniversary_SF.upk | SARPBC-10 |
+| Wheel_ANouvea_SF.upk | Balla-Carrà | Animated textures |
+| wheel_aqua_SF.upk | Pyramidia |
+| wheel_armored_SF.upk | ARMR |
+| WHEEL_Atlantis_SF.upk | Tunica | Missing tire textures |
+| WHEEL_Ballistic_SF.upk | Bender |
+| Wheel_berry_front_SF.upk | The Dark Knight Rises Tumbler |
+| wheel_betray_tier1_SF.upk | Capacitor I | Animated textures |
+| wheel_betray_tier2_SF.upk | Capacitor II | Animated textures |
+| wheel_betray_tier3_SF.upk | Capacitor III | Animated textures |
+| wheel_betray_tier4_SF.upk | Capacitor IV | Animated textures |
+| wheel_blender_SF.upk | Blender |
+| WHEEL_Bling_SF.upk | Lucci |
+| wheel_bluemoon_SF.upk | Zefram, Zefram: Infinite | Infinity effect |
+| wheel_bolt_SF.upk | The Flash | Animated textures |
+| wheel_bone_SF.upk | WW5SP |
+| Wheel_Bright_SE_SF.upk | Usurper: Holographic | Esports wheel with logos |
+| Wheel_Bright_SF.upk | Usurper | Esports wheel with logos |
+| WHEEL_Brink_SF.upk | Tomahawk |
+| wheel_budokan_SF.upk | Illuminata | Animated textures |
+| WHEEL_Caliber_SF.upk | Dieci |
+| wheel_cannonboy_SF.upk | Triton |
+| wheel_capture_SF.upk | Generator I |
+| wheel_capture_Tier2_SF.upk | Generator II | Animated textures |
+| WHEEL_CarCar_SF.upk | Chakram |
+| WHEEL_Carriage_SF.upk | Carriage |
+| wheel_cassette02_SF.upk | Cassette | Skeleton for non-rotating parts |
+| wheel_cateyes_SF.upk | Grimalkin | Animated textures |
+| wheel_challah02_SF.upk | '70 Dodge Charger R/T |
+| wheel_charged_SF.upk | Ice Charger |
+| wheel_chewy_SF.upk | Libertine |
+| wheel_chief_se_SF.upk | Metalwork |
+| wheel_chief_SF.upk | Metalwork: Inverted | Animated textures |
+| wheel_clockgear_se_SF.upk | Sprocket: Infinite | Infinity effect |
+| wheel_clockgear_SF.upk | Sprocket |
+| wheel_compression_SF.upk | Revenant |
+| wheel_crush_SF.upk | Gernot | Animated textures |
+| wheel_cruxe_SF.upk | Cruxe |
+| WHEEL_Crypt_SF.upk | Almas |
+| wheel_cyborg_SF.upk | Bionic | Esports wheel with logos |
+| wheel_daggy_SF.upk | Fast 4WD |
+| wheel_daisuke_SF.upk | Kyrios |
+| WHEEL_Darkcar_SF.upk | '16 Batmobile |
+| WHEEL_DeepDish_SF.upk | Stallion |
+| wheel_diggy_SF.upk | MR11 |
+| wheel_doggy_SF.upk |  |
+| WHEEL_Donut_SF.upk | Doughnut | Paint uses ALPHA channel instead of RED |
+| wheel_dragon_SF.upk |  |
+| WHEEL_Dynamo_SF.upk |  |
+| Wheel_Eggplant_SF.upk |  |
+| wheel_emerald_SF.upk |  |
+| wheel_enspier_SF.upk |  |
+| wheel_esports01_SF.upk |  |
+| Wheel_esports01_SkeletalMesh_SF.upk |  |
+| wheel_esports02_pro_SF.upk |  |
+| wheel_esports02_SF.upk |  |
+| wheel_etb_SF.upk |  |
+| wheel_exotic_SF.upk |  |
+| wheel_feline_SF.upk |  |
+| wheel_fireplace_SF.upk |  |
+| wheel_fireplug_SF.upk |  |
+| wheel_focaccia_SF.upk |  |
+| wheel_follin_SF.upk |  |
+| WHEEL_Forge_SF.upk |  |
+| wheel_fork_SF.upk |  |
+| wheel_fridge_se_SF.upk |  |
+| wheel_fridge_SF.upk |  |
+| wheel_fsl_SF.upk |  |
+| wheel_furniss_SF.upk |  |
+| wheel_gaiden_SF.upk |  |
+| wheel_gearlock_SF.upk |  |
+| wheel_Getsi_SF.upk |  |
+| WHEEL_Gilliam_SF.upk |  |
+| wheel_glassy_SF.upk |  |
+| wheel_globe_SF.upk |  |
+| WHEEL_GreyCar_SF.upk |  |
+| wheel_hanzawa_SF.upk |  |
+| wheel_hiro_SF.upk |  |
+| wheel_hologram_SF.upk |  |
+| wheel_hurl_SF.upk |  |
+| WHEEL_Hydra_SF.upk |  |
+| wheel_hypnos_SF.upk |  |
+| wheel_incinerator_se_SF.upk |  |
+| wheel_incinerator_SF.upk |  |
+| Wheel_InfinityMirror_SF.upk |  |
+| wheel_inn_SF.upk |  |
+| wheel_jazz_SF.upk |  |
+| wheel_jzwsp19blue_SF.upk |  |
+| wheel_jzwsp19red_SF.upk |  |
+| wheel_kettle_SF.upk |  |
+| wheel_lean_SF.upk |  |
+| wheel_levain_SF.upk |  |
+| WHEEL_Lightning_SF.upk |  |
+| WHEEL_LightWheel_SF.upk |  |
+| WHEEL_LoneWolf_SF.upk |  |
+| WHEEL_LowRider_SF.upk |  |
+| wheel_manno_se_SF.upk |  |
+| wheel_manno_SF.upk |  |
+| wheel_maple_SF.upk |  |
+| Wheel_Marauder_SF.upk |  |
+| wheel_melonpan_SF.upk |  |
+| wheel_mermaid_SF.upk |  |
+| wheel_mizutani_SF.upk |  |
+| WHEEL_Mob_SF.upk |  |
+| WHEEL_NeoWheel_SF.upk |  |
+| WHEEL_Neo_SF.upk |  |
+| wheel_nerve_SF.upk |  |
+| Wheel_Ninja_SF.upk |  |
+| wheel_number6_SF.upk |  |
+| wheel_obscure_SF.upk |  |
+| WHEEL_OffRoad_SF.upk |  |
+| wheel_offsetracer_SF.upk |  |
+| Wheel_Pedigree_SF.upk |  |
+| wheel_peppermint_SF.upk |  |
+| wheel_perl_se_SF.upk |  |
+| wheel_perl_SF.upk |  |
+| wheel_phantom_SF.upk |  |
+| wheel_pill_SF.upk |  |
+| wheel_plasm_SF.upk |  |
+| wheel_precision_SF.upk |  |
+| Wheel_Proto09_esports_SF.upk |  |
+| WHEEL_Proto09_SF.upk |  |
+| WHEEL_Proto10_SF.upk |  |
+| wheel_Proto11_SF.upk |  |
+| wheel_proto12_SF.upk |  |
+| wheel_proto13_SF.upk |  |
+| wheel_proto14_SF.upk |  |
+| wheel_Proto15_SF.upk |  |
+| wheel_proto16_SF.upk |  |
+| WHEEL_Proto_01_SF.upk |  |
+| WHEEL_Proto_02_SF.upk |  |
+| WHEEL_Proto_04_SF.upk |  |
+| wheel_proto_07_SF.upk |  |
+| wheel_psyonix_SF.upk |  |
+| wheel_pumpernickel_SF.upk |  |
+| wheel_range_se_SF.upk |  |
+| wheel_range_SF.upk |  |
+| wheel_razzlemadoo_SF.upk |  |
+| wheel_reactor_SF.upk |  |
+| wheel_reaper_SF.upk |  |
+| wheel_reverb_SF.upk |  |
+| WHEEL_Revolution_SF.upk |  |
+| wheel_rhino2_SF.upk |  |
+| wheel_ridge_SF.upk |  |
+| wheel_RLCS3_SF.upk |  |
+| wheel_rmp_SF.upk |  |
+| wheel_roboteye_SF.upk |  |
+| wheel_ron_SF.upk |  |
+| wheel_rotor_SF.upk |  |
+| wheel_ryeket_SF.upk |  |
+| wheel_scallop02_SF.upk |  |
+| wheel_scallop_SF.upk |  |
+| WHEEL_Scarab_SF.upk |  |
+| wheel_seasonnine01_SF.upk |  |
+| wheel_seasonnine02_SF.upk |  |
+| wheel_seasonnine03_SF.upk |  |
+| wheel_seasonnine04_SF.upk |  |
+| wheel_seasonnine05_SF.upk |  |
+| wheel_seasonnine06_SF.upk |  |
+| wheel_seasonsix01_SF.upk |  |
+| wheel_seasonsix02_SF.upk |  |
+| wheel_seasonsix03_SF.upk |  |
+| wheel_seasonsix04_SF.upk |  |
+| wheel_seasonsix05_SF.upk |  |
+| wheel_seasonsix06_SF.upk |  |
+| wheel_seasonthree01_SF.upk |  |
+| wheel_seasonthree02_SF.upk |  |
+| wheel_seasonthree03_SF.upk |  |
+| wheel_seasonthree04_SF.upk |  |
+| wheel_seastar_SF.upk |  |
+| WHEEL_SingleSpoke_SF.upk |  |
+| WHEEL_SkullxBones_SF.upk |  |
+| wheel_slime_SF.upk |  |
+| wheel_snowflake_SF.upk |  |
+| WHEEL_SnowTire_SF.upk |  |
+| Wheel_SoccerBall_SF.upk |  |
+| wheel_Spectral_SF.upk |  |
+| WHEEL_Spiked_SF.upk |  |
+| Wheel_Spinner_SF.upk |  |
+| wheel_spiralizer_SF.upk |  |
+| wheel_spitfire_SF.upk |  |
+| WHEEL_Star_SF.upk |  |
+| WHEEL_Storm_SF.upk |  |
+| wheel_sunset_SF.upk |  |
+| wheel_swipe_se_SF.upk |  |
+| wheel_swipe_SF.upk |  |
+| wheel_sz_SF.upk |  |
+| wheel_tane_se_SF.upk |  |
+| wheel_tane_SF.upk |  |
+| WHEEL_Tarantula_SF.upk |  |
+| wheel_teslacoil_SF.upk |  |
+| Wheel_Totaka_SF.upk |  |
+| wheel_treblepro_SF.upk |  |
+| wheel_treble_mega_SF.upk |  |
+| wheel_treble_SF.upk |  |
+| WHEEL_Triad_SF.upk |  |
+| wheel_vented_se_SF.upk |  |
+| wheel_vented_SF.upk |  |
+| wheel_visceral_SF.upk |  |
+| WHEEL_Vortex_SF.upk |  |
+| Wheel_Vulcan_SF.upk |  |
+| Wheel_WastelandTruck_SF.upk |  |
+| wheel_watermelon_SF.upk |  |
+| wheel_witchbrew_SF.upk |  |
+| wheel_wreath_SF.upk |  |
+| wheel_ww_SF.upk |  |
+| WHEEL_Wynd_SF.upk |  |
+| wheel_yamane_SF.upk |  |
+| wheel_yuzo_SF.upk |  |
+| wheel_zag_01_SF.upk |  |
+| Wheel_Zag_02_SF.upk |  |
+| WHEEL_Zeta_SF.upk |  |
+| wheel_zoid_SF.upk |  |
+| wheel_zooms_SF.upk |  |
+| wheel_zteighteenb_SF.upk |  |
+| wheel_zteighteen_SF.upk |  |
+| wheel_zytech_SF.upk |  |
+
+### Other
+OEM wheels are found in older body files like octane or dominus.

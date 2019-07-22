@@ -1,6 +1,6 @@
 | Name | File |
 | ---- | ---- |
-| '16 Batmobile |  |
+| '16 Batmobile | WHEEL_Darkcar_SF.upk |
 | '70 Dodge Charger R/T | wheel_challah02_SF.upk |
 | '89 Batmobile |  |
 | '99 Nissan Skyline GT-R R34 |  |
@@ -57,7 +57,7 @@
 | FGSP | Wheel_3circles_SF.upk |
 | FSL |  |
 | Falco |  |
-| Fast 4WD |  |
+| Fast 4WD | wheel_daggy_SF.upk |
 | Finny |  |
 | Fireplug |  |
 | Foreman |  |
@@ -90,7 +90,7 @@
 | Jurassic Jeep� Wrangler |  |
 | K2 |  |
 | Kalos |  |
-| Kyrios |  |
+| Kyrios | wheel_daisuke_SF.upk |
 | Libertine | wheel_chewy_SF.upk |
 | Lobo |  |
 | Looper |  |

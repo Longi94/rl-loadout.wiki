@@ -4,7 +4,7 @@
 | wheel_50th_SF.upk | Hot Wheels 50th | Rim texture has alpha channel |
 | wheel_7spoke_SF.upk | Septem | Painted tires |
 | wheel_8bit_SF.upk | Low-Poly |
-| WHEEL_Aftershock_SF.upk |  |
+| WHEEL_Aftershock_SF.upk | Aftershock |
 | wheel_airmage_pro_SF.upk | Aero Mage Pro |
 | Wheel_airmage_SF.upk | Aero Mage | Has a default texture unaffected by the paint |
 | wheel_alberto_SF.upk | Aether |

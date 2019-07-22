@@ -183,7 +183,7 @@
 | Sprocket | wheel_clockgear_SF.upk |
 | Sprocket: Infinite | wheel_clockgear_se_SF.upk |
 | Spyder |  |
-| Stallion |  |
+| Stallion | WHEEL_DeepDish_SF.upk |
 | Stella |  |
 | Stella: Inverted |  |
 | Stern |  |

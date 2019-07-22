@@ -67,7 +67,7 @@
 | wheel_esports02_SF.upk | Ninja |
 | wheel_etb_SF.upk | E.T. |
 | wheel_exotic_SF.upk | Troika |
-| wheel_feline_SF.upk | ??? |
+| wheel_feline_SF.upk | Knight Rider |
 | wheel_fireplace_SF.upk | Holiday Hearth | Multiple meshes, animated |
 | wheel_fireplug_SF.upk | Fireplug |
 | wheel_focaccia_SF.upk | SLK |

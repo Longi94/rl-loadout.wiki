@@ -54,7 +54,7 @@
 | WHEEL_Darkcar_SF.upk | '16 Batmobile |
 | WHEEL_DeepDish_SF.upk | Stallion |
 | wheel_diggy_SF.upk | MR11 |
-| wheel_doggy_SF.upk |  |
+| wheel_doggy_SF.upk | Gazella GT |
 | WHEEL_Donut_SF.upk | Doughnut | Paint uses ALPHA channel instead of RED |
 | wheel_dragon_SF.upk |  |
 | WHEEL_Dynamo_SF.upk |  |

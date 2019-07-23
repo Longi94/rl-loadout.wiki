@@ -18,7 +18,7 @@
 | body_enspier_tier1_SF.upk | Artemis |
 | body_enspier_tier2_SF.upk | Artemis G1 |
 | body_enspier_Tier3_SF.upk | Artemis GXT |
-| body_feline_SF.upk | Knight Rider |
+| body_feline_SF.upk | K.I.T.T. |
 | body_flatbread_SF.upk | Mantis |
 | body_focaccia_SF.upk | Animus GP |
 | Body_Force_SF.upk | Breakout |

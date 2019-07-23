@@ -5,6 +5,8 @@ Rocket League uses Unreal and meshes and textures can be extracted from upk file
 
 The first optiont might still fail with a few files, you might want to try the second option in that case.
 
+All this was made possible thanks to [Gildor](https://www.gildor.org/en/about) and [AltimorTASDK](https://github.com/AltimorTASDK)
+
 ## UModel
 
 * Set the path to where the cooked game files are, like `...Steam\steamapps\common\rocketleague\TAGame\CookedPCConsole`.

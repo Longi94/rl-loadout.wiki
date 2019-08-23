@@ -31,7 +31,7 @@
 | body_mango_tier1_SF.upk | Guardian |
 | body_mango_tier2_SF.upk | Guardian G1 |
 | body_mango_tier3_SF.upk | Guardian GXT |
-| body_maple_SF.upk | Jurassic Jeep® Wrangler  |
+| body_maple_SF.upk | Jurassic Jeep® Wrangler | Blue textures and normals in TAGame.upk |
 | Body_Marauder_SF.upk | Marauder |
 | body_Melonpan_SF.upk | '99 Nissan Skyline GT-R R34 |
 | body_Multigrain_SF.upk | Imperator DT5 |

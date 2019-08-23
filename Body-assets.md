@@ -41,7 +41,7 @@
 | Body_NeoCar_SF.upk | Masamune |
 | Body_Number6_SF.upk | Proteus |
 | Body_O2_SF.upk | Octane ZSR |
-| Body_Octane_SF.upk | Octane | Missing chassis texture |
+| Body_Octane_SF.upk | Octane | Chassis texture is in TAGame.upk |
 | Body_Orion_SF.upk | Paladin |
 | body_pumpernickel_SF.upk | Centio V17 |
 | body_retro_SF.upk | Nimbus |

@@ -33,6 +33,9 @@
 | body_mango_tier3_SF.upk | Guardian GXT |
 | body_maple_SF.upk | Jurassic Jeep® Wrangler | Blue textures and normals in TAGame.upk |
 | Body_Marauder_SF.upk | Marauder |
+| body_melon_tier_01_SF.upk | Mudcat |
+| body_melon_tier_02_SF.upk | Mudcat G1 |
+| body_melon_tier_03_SF.upk | Mudcat GXT |
 | body_Melonpan_SF.upk | '99 Nissan Skyline GT-R R34 |
 | body_Multigrain_SF.upk | Imperator DT5 |
 | Body_MuscleCar2_SF.upk | Dominus GT |

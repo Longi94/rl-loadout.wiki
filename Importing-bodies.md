@@ -33,4 +33,9 @@ umodel.exe -path=<RL install path>\TAGame\CookedPCConsole -game=rocketleague -uc
    1. If the thumbnail is missing from the bucket, go ahead and export that too.
 5. You can find the exported files in the export folder. Open an upk file by double clicking on it in UE Viewer, then click on `Tools > Open export folder`.
 
+## Blender
+
+1. Start with an empty project (delete everything by pressing 'A' then 'Delete').
+1. Import the main body mesh () into blender `File > Import > Skeleton Mesh (.psk)`
+
 TBC...

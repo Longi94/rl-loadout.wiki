@@ -1,8 +1,8 @@
-Rocket League uses Unreal and meshes and textures can be extracted from upk files using UModel (http://bakkesmod.com/). Make sure you have the latest version to have support for decrypting files.
+Rocket League uses Unreal and meshes and textures can be extracted from upk files using UModel (https://www.gildor.org/en/projects/umodel). Make sure you have the latest version to have support for decrypting files.
 
 ## Item db
 
-You can use bakkesmod to extract a list of all RL items. This makes it easier to find a specific item since item name can be different from the file name.
+You can use bakkesmod (http://bakkesmod.com/) to extract a list of all RL items. This makes it easier to find a specific item since item name can be different from the file name.
 
 1. Open Rocket League with Bakkesmod running
 2. Press F6 to bring up the console.

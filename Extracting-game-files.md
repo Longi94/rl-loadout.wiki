@@ -1,22 +1,14 @@
-Rocket League uses Unreal and meshes and textures can be extracted from upk files using UModel. However RL files are encrypted, you have two options.
-
-1. Use a [modified version of UModel](https://github.com/AltimorTASDK/UModel/releases/tag/rocketleagueauto) that decrypts RL files.
-2. Use the [original UModel](https://www.gildor.org/en/projects/umodel) along with along with [RLUPKTool](https://github.com/AltimorTASDK/RLUPKTool). Drag the encrypted upk onto RLUPKTool to decrypt them.
-
-The first optiont might still fail with a few files, you might want to try the second option in that case.
-
-All this was made possible thanks to [Gildor](https://www.gildor.org/en/about) and [AltimorTASDK](https://github.com/AltimorTASDK)
+Rocket League uses Unreal and meshes and textures can be extracted from upk files using UModel (http://bakkesmod.com/). Make sure you have the latest version to have support for decrypting files.
 
 ## UModel
 
-* Set the path to where the cooked game files are, like `...Steam\steamapps\common\rocketleague\TAGame\CookedPCConsole`.
-* Select 'Override game detection' and select Unreal engine 3 and Rocket League.
-* Leave all other options and click on 'OK'.
-* UModel might take a few seconds to read all the files.
-* Find the file you want to extract from and double click on it to view its contents (files ending in _T_SF are all thumbnails of items).
-* Find the mesh or texture you want to extract with PageUp/PageDown buttons.
-* Extract with `Tools/Export current object`.
-* Extracted files will be in a folder called `UmodelExport` in UModels working directory.
-
-Since UModel might crash you may want to create a script/shortcut to launch UModel with the correct configuration:
-`umodel.exe "-path=C:\Program Files (x86)\Steam\steamapps\common\rocketleague\TAGame\CookedPCConsole" -game=rocket`
+1. Find the product name of the bnody in the `items.csv`. In case of the Fennec, it's `body_grain` (with the `Product_TA ProductsDB.Products.` prefix.
+2. Run UE Viewer with the following flags. It will take a few seconds for it to read all the files for the first time:
+```
+umodel.exe -path=<RL install path>\TAGame\CookedPCConsole -game=rocketleague -uc
+```
+3. The `-uc` flag is for extracting unreal scripts that contain information about sockets (e.g. topper position on cars).
+4. Once it opens, search for `body_grain`.
+5. There will be two results, one that ends in `_SF` and one that ends in `_T_SF`. The `_T_SF` files contain the thumbnail images of items. Select `body_grain_SF.upk` and click on `Export`. This will export any assets found in that file.
+   1. If the thumbnail is missing from the bucket, go ahead and export that too.
+6. You can find the exported files in the export folder. Open an upk file by double clicking on it in UE Viewer, then click on `Tools > Open export folder`.

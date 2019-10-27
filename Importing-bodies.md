@@ -12,30 +12,22 @@ This guide will walk you through the example of extracting a body from Rocket Le
 * (optional) UE Explorer (https://eliotvu.com/portfolio/view/21/ue-explorer) with a custom DLL (https://www.dropbox.com/s/nub71g9b7qesykr/AssetExtraction.zip?dl=0), copy `Eliot.UELib.dll` to the UE explorer installation folder.
 * (optional) Access to the admin page and the Google Cloud Storage bucket. Ping me on [discord](https://discord.gg/c8cArY9) for those.
 
-## Item db
+## Extract
 
-Use bakkesmod to extract a list of all RL items.
-
-1. Open Rocket League with Bakkesmod running
-2. Press F6 to bring up the console.
-3. Run the `dumpitems` command.
-4. This creates an `items.csv` file under `rocketleague\Binaries\Win32`
-
-## Extracting game files
-
-1. Find the product name of the bnody in the `items.csv`. In case of the Fennec, it's `body_grain` (with the `Product_TA ProductsDB.Products.` prefix.
-2. Run UE Viewer with the following flags. It will take a few seconds for it to read all the files for the first time:
-```
-umodel.exe -path=<RL install path>\TAGame\CookedPCConsole -game=rocketleague -uc
-```
-3. Once it opens, search for `body_grain`.
-4. There will be two results, one that ends in `_SF` and one that ends in `_T_SF`. The `_T_SF` files contain the thumbnail images of items. Select `body_grain_SF.upk` and click on `Export`. This will export any assets found in that file.
-   1. If the thumbnail is missing from the bucket, go ahead and export that too.
-5. You can find the exported files in the export folder. Open an upk file by double clicking on it in UE Viewer, then click on `Tools > Open export folder`.
+First, extract the files of the Fennec. [Read more.](https://github.com/Longi94/rl-loadout/wiki/Extracting-game-files)
 
 ## Blender
 
 1. Start with an empty project (delete everything by pressing 'A' then 'Delete').
-1. Import the main body mesh () into blender `File > Import > Skeleton Mesh (.psk)`
+2. Import the main body mesh (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.psk` file) into blender `File > Import > Skeleton Mesh (.psk)`.
+3. Import the sockets (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.uc` file) into blender `File > Import > Unreal Scripts Sockets`. This creates a bunch of empty objects that can be used as sockets.
+4. Import wheel mesh information:
+    1. Press F3 and search for `Import Wheel Settings`
+    2. Type in the product name, `body_grain` in case of the fennec
+    3. This imports wheel and hitbox information from the [spreadsheet](https://github.com/Longi94/rl-loadout/wiki/Data).
+    4. If you get an error, the body is missing from the and needs to be added manually.
+    5. You should see the data in the scene properties.
+
+![https://i.imgur.com/p3wp0M5.png](Scene properties)
 
 TBC...

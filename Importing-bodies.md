@@ -18,16 +18,17 @@ First, extract the files of the Fennec. [Read more.](https://github.com/Longi94/
 
 ## Blender
 
-1. Start with an empty project (delete everything by pressing 'A' then 'Delete').
-2. Import the main body mesh (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.psk` file) into blender `File > Import > Skeleton Mesh (.psk)`.
-3. Import the sockets (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.uc` file) into blender `File > Import > Unreal Scripts Sockets`. This creates a bunch of empty objects that can be used as sockets.
-4. Import wheel mesh information:
+Start with an empty project (delete everything by pressing 'A' then 'Delete').
+
+### Importing
+
+1. Import the main body mesh (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.psk` file) into blender `File > Import > Skeleton Mesh (.psk)`.
+2. Import the sockets (`UmodelExport\body_grain_SF\SkeletalMesh3\Body_Grain_SK.uc` file) into blender `File > Import > Unreal Scripts Sockets`. This creates a bunch of empty objects that can be used as sockets.
+3. Import wheel mesh information:
     1. Press F3 and search for `Import Wheel Settings`
     2. Type in the product name, `body_grain` in case of the fennec
     3. This imports wheel and hitbox information from the [spreadsheet](https://github.com/Longi94/rl-loadout/wiki/Data).
     4. If you get an error, the body is missing from the and needs to be added manually.
-    5. You should see the data in the scene properties.
-
-![https://i.imgur.com/p3wp0M5.png](Scene properties)
+    5. You should see the data in the scene properties. ![Scene properties](https://i.imgur.com/enUP99W.png)
 
 TBC...

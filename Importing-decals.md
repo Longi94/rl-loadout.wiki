@@ -1,4 +1,4 @@
-For now this guide will only cover non animated decals as it's currently unknown how to export animated decals and use them. I suspect that animated decals are made with custom shader programs.
+For now this guide will only cover non-animated decals as it's currently unknown how to export animated decals and use them. I suspect that animated decals are made with custom shader programs.
 
 ## Requirements
 
